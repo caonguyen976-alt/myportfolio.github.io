@@ -1,1 +1,20 @@
 # myportfolio.github.io
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My portfolio</title>
+  </head>
+
+  <body>
+    <h1>About me</h1>
+    <p>I'm year 12 student.</p>
+    <p>I'm studying Software Engineering.</p>
+    <p>I'm interested in web development</p>
+    <h2>Navigation</h2>
+    <p>Learn more on my <a href="myportfolio.github.io">About Me page</a>.</p>
+  </body>
+
+</html>
