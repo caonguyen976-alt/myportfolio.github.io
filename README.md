@@ -15,7 +15,8 @@
     <p>I'm interested in web development</p>
     <p>Basketball is my favourite sport but right now i can not play too much because of accident.</p>
 
-    ![image alt](https://github.com/caonguyen976-alt/myportfolio.github.io/blob/14e4a95196b530303abb870bb5c9f2e68be2352b/basketball.jpg)
+   <image src="https://github.com/caonguyen976-alt/myportfolio.github.io/blob/14e4a95196b530303abb870bb5c9f2e68be2352b/basketball.jpg" alt="My Sport">
+     
     <h2>Navigation</h2>
     <p>Learn more on my <a href="myportfolio.github.io">About Me page</a>.</p>
   </body>
