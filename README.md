@@ -9,7 +9,7 @@
 
   </head>
 
-  <body style="background-color: lightblue;">
+  <body>
     <h1>About me</h1>
     <p>I'm year 12 student.</p>
     <p>I'm studying Software Engineering.</p>
