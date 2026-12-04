@@ -16,7 +16,7 @@
     <p>I'm interested in web development</p>
     <p>Basketball is my favourite sport but right now i can not play too much because of accident.</p>
 
-  <image src="https://github.com/caonguyen976-alt/myportfolio.github.io/blob/14e4a95196b530303abb870bb5c9f2e68be2352b/basketball.jpg" alt="My Sport">
+  <img src="basketball.jpg" alt="My Sport" width="300">
     <p>My favourite sport when i come to Australia.</p>
    
    <h2>Navigation</h2>
